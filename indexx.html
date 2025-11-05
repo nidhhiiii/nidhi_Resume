@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nidhishree - Professional Profile</title>
+    <!-- Load Tailwind CSS CDN for modern, utility-first styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font loading (Tailwind defaults to Inter, confirming here) */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Slate 50 */
+        }
+        .content-section {
+            transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+        }
+        .hidden-section {
+            display: none;
+            opacity: 0;
+            transform: translateY(10px);
+        }
+        .visible-section {
+            display: block;
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .nav-link {
+            transition: all 0.3s ease;
+        }
+        .nav-link.active {
+            background-color: #1e40af; /* Blue 700 */
+            color: white;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="min-h-screen antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-gray-900 shadow-xl sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold text-white tracking-wider">Nidhishree</h1>
+            
+            <!-- Navigation Links -->
+            <nav class="flex space-x-2 sm:space-x-4">
+                <button id="nav-resume" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-gray-300 hover:bg-gray-700 active">Resume</button>
+                <button id="nav-bio" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-gray-300 hover:bg-gray-700">Bio-data</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-4xl mx-auto p-4 sm:p-6 lg:p-8">
+
+        <!-- RESUME Section (Initially Visible) -->
+        <section id="resume-section" class="content-section visible-section">
+            <h2 class="text-4xl font-bold text-gray-800 mb-6 border-b-4 border-blue-600 pb-2">Professional Resume</h2>
+            
+            <!-- Professional Summary -->
+            <div class="bg-white p-6 rounded-xl shadow-lg mb-8">
+                <h3 class="text-2xl font-semibold text-blue-800 mb-3">Summary</h3>
+                <p class="text-gray-600 leading-relaxed">Highly motivated and results-driven Senior Software Engineer with 8+ years of experience in developing and deploying scalable web applications. Expertise in full-stack development, cloud infrastructure (AWS/Azure), and leading agile teams to deliver high-quality, efficient code.</p>
+            </div>
+
+            <!-- Experience -->
+            <div class="bg-white p-6 rounded-xl shadow-lg mb-8">
+                <h3 class="text-2xl font-semibold text-blue-800 mb-4">Work Experience</h3>
+                
+                <article class="border-l-4 border-blue-500 pl-4 mb-6">
+                    <h4 class="text-xl font-bold text-gray-700">Software Architect</h4>
+                    <p class="text-sm font-medium text-blue-600">TechInnovate Solutions | 2020 – Present</p>
+                    <ul class="list-disc list-inside mt-2 space-y-1 text-gray-600">
+                        <li>Led architectural design for microservices, reducing latency by 30%.</li>
+                        <li>Mentored a team of 5 junior developers on best coding practices.</li>
+                        <li>Implemented CI/CD pipelines using GitHub Actions and Terraform.</li>
+                    </ul>
+                </article>
+
+                <article class="border-l-4 border-blue-500 pl-4">
+                    <h4 class="text-xl font-bold text-gray-700">Software Developer</h4>
+                    <p class="text-sm font-medium text-blue-600">WebSpark Corp | 2017 – 2020</p>
+                    <ul class="list-disc list-inside mt-2 space-y-1 text-gray-600">
+                        <li>Developed and maintained customer-facing features using React and Node.js.</li>
+                        <li>Collaborated with QA to ensure 99.9% uptime on primary services.</li>
+                    </ul>
+                </article>
+            </div>
+            
+            <!-- Skills & Education -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Skills -->
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-semibold text-blue-800 mb-4">Key Skills</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-gray-200 text-gray-700 rounded-full text-sm font-medium">React</span>
+                        <span class="px-3 py-1 bg-gray-200 text-gray-700 rounded-full text-sm font-medium">Node.js</span>
+                        <span class="px-3 py-1 bg-gray-200 text-gray-700 rounded-full text-sm font-medium">AWS</span>
+                        <span class="px-3 py-1 bg-gray-200 text-gray-700 rounded-full text-sm font-medium">Terraform</span>
+                        <span class="px-3 py-1 bg-gray-200 text-gray-700 rounded-full text-sm font-medium">PostgreSQL</span>
+                        <span class="px-3 py-1 bg-gray-200 text-gray-700 rounded-full text-sm font-medium">TypeScript</span>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-semibold text-blue-800 mb-4">Education</h3>
+                    
+                    <article class="mb-4">
+                        <p class="text-lg font-bold text-gray-700"> Computer Science</p>
+                        <p class="text-sm text-gray-500">Christ University | 2015 – 2017</p>
+                    </article>
+                    
+                    <article>
+                        <p class="text-lg font-bold text-gray-700">B.Tech. Information Technology</p>
+                        <p class="text-sm text-gray-500">University of Benguluru, Karnataka | 2011 – 2015</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- BIO-DATA Section (Initially Hidden) -->
+        <section id="bio-section" class="content-section hidden-section">
+            <h2 class="text-4xl font-bold text-gray-800 mb-6 border-b-4 border-blue-600 pb-2">Personal Bio-data</h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Contact & Photo Card -->
+                <div class="lg:col-span-1 bg-white p-6 rounded-xl shadow-lg flex flex-col items-center">
+                    <!-- Changed text=AJ to text=NR -->
+                    <img src="https://placehold.co/150x150/1e40af/ffffff?text=NR" alt="Profile Photo Placeholder" class="rounded-full w-32 h-32 object-cover mb-4 ring-4 ring-blue-500">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Nidhishree</h3>
+                    
+                    <div class="space-y-2 text-gray-600 w-full">
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-5 h-5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            <p>nidhi@example.com</p>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-5 h-5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.128a11.042 11.042 0 005.516 5.516l1.128-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.79 21 3 14.21 3 6V5z"></path></svg>
+                            <p>+91 87463 84074</p>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-5 h-5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <p>Benguluru</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Personal Details & Hobbies -->
+                <div class="lg:col-span-2 space-y-8">
+                    <!-- Personal Details -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <h3 class="text-2xl font-semibold text-blue-800 mb-4">Personal Details</h3>
+                        <dl class="space-y-3 text-gray-700">
+                            <div class="flex border-b border-gray-100 pb-2">
+                                <dt class="font-medium w-1/3">Date of Birth:</dt>
+                                <dd class="w-2/3">March 3, 2005</dd>
+                            </div>
+                            <div class="flex border-b border-gray-100 pb-2">
+                                <dt class="font-medium w-1/3">Nationality:</dt>
+                                <dd class="w-2/3">Indian</dd>
+                            </div>
+                            <div class="flex border-b border-gray-100 pb-2">
+                                <dt class="font-medium w-1/3">Marital Status:</dt>
+                                <dd class="w-2/3">Single</dd>
+                            </div>
+                            <div class="flex">
+                                <dt class="font-medium w-1/3">Languages:</dt>
+                                <dd class="w-2/3">English (Native), Hindi, Kannnada(Conversational)</dd>
+                            </div>
+                        </dl>
+                    </div>
+
+                    <!-- Hobbies -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <h3 class="text-2xl font-semibold text-blue-800 mb-4">Interests & Hobbies</h3>
+                        <ul class="list-none space-y-2 text-gray-700">
+                            <li class="flex items-center space-x-2">
+                                <span class="text-blue-500">&#9992;</span>
+                                <span>Pilot</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <span class="text-blue-500">&#127942;</span>
+                                <span>Marathon Running (Completed 5 major races)</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <span class="text-blue-500">&#128218;</span>
+                                <span>Literature and Science Fiction</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-100 mt-12 py-6 text-center text-gray-600 text-sm">
+        &copy; 2025 Nidhishree | Professional Profile | Built with HTML, Tailwind CSS, and JavaScript.
+    </footer>
+
+    <!-- Load jQuery CDN (as requested, though not strictly needed for this logic) -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+    <script>
+        // Vanilla JavaScript for view switching
+        const resumeSection = document.getElementById('resume-section');
+        const bioSection = document.getElementById('bio-section');
+        const navResume = document.getElementById('nav-resume');
+        const navBio = document.getElementById('nav-bio');
+
+        /**
+         * Switches the active content section.
+         * @param {string} targetId - The ID of the section to show ('resume' or 'bio').
+         */
+        function switchView(targetId) {
+            const sections = [
+                { id: 'resume', element: resumeSection, nav: navResume },
+                { id: 'bio', element: bioSection, nav: navBio }
+            ];
+
+            sections.forEach(section => {
+                if (section.id === targetId) {
+                    // Show target section
+                    section.element.classList.remove('hidden-section');
+                    section.element.classList.add('visible-section');
+                    // Set active state on navigation button
+                    section.nav.classList.add('active');
+                    section.nav.classList.remove('text-gray-300', 'hover:bg-gray-700');
+                } else {
+                    // Hide other sections
+                    section.element.classList.remove('visible-section');
+                    section.element.classList.add('hidden-section');
+                    // Remove active state from other navigation buttons
+                    section.nav.classList.remove('active');
+                    section.nav.classList.add('text-gray-300', 'hover:bg-gray-700');
+                }
+            });
+        }
+
+        // Add event listeners to navigation buttons
+        navResume.addEventListener('click', () => switchView('resume'));
+        navBio.addEventListener('click', () => switchView('bio'));
+
+        // Initialize the first view (ensure 'Resume' is active on load)
+        window.onload = () => {
+             // Initial setup for navigation styling
+             navResume.classList.add('active');
+             navBio.classList.add('text-gray-300', 'hover:bg-gray-700');
+
+             // Optional: You could read the URL hash here to deep-link to a section
+             const initialHash = window.location.hash.substring(1);
+             if (initialHash === 'bio') {
+                 switchView('bio');
+             } else {
+                 switchView('resume');
+             }
+        };
+
+    </script>
+</body>
+</html>
